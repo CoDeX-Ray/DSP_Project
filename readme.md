@@ -28,7 +28,7 @@ A lightweight, terminal-based MATLAB simulator that demonstrates the Nyquist sam
 1. Clone or download this repository:
 
    ```bash
-   git clone <your-private-repo-url>
+   git clone https://github.com/CoDeX-Ray/DSP_Project.git
    ```
 
 2. Open MATLAB and set your **Current Folder** to the repository directory.
